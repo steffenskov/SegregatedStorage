@@ -63,8 +63,3 @@ You can however quite easily build your own `IStorageProvider<TKey>` or `IFileRe
 different technologies.
 
 Feel free to submit a PR if you add a provider/repository you want to share with everyone else.
-
-# Documentation
-
-Auto generated documentation via [DocFx](https://github.com/dotnet/docfx) is available
-here: https://steffenskov.github.io/SegregatedStorage/
